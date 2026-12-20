@@ -1,0 +1,15 @@
+.kb{font-family:system-ui,sans-serif;font-size:18px;line-height:1.55;color:#4a1d3a;background:#fff5f8;max-width:820px;margin:0 auto;padding:24px 16px 48px}
+.kb h1,.kb h2{font-family:Georgia,'Times New Roman',serif;line-height:1.2;color:#6b2c5f}
+.kb h1{font-size:34px;margin:0 0 8px}
+.kb h2{font-size:24px;margin:36px 0 8px;border-top:2px solid #e58fb0;padding-top:12px}
+.kb svg,.kb .chart{width:100%;display:block}
+.kb .chart{height:340px}
+.kb .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0}
+.kb input[type=range]{flex:1;min-width:200px;accent-color:#c2185b}
+.kb button{font:inherit;padding:6px 14px;border:2px solid #c2185b;background:#fff;color:#8f1246;border-radius:6px;cursor:pointer}
+.kb button:hover{background:#fde7ee}
+.kb button:focus-visible,.kb input:focus-visible{outline:3px solid #6b2c5f;outline-offset:2px}
+.kb table{border-collapse:collapse;width:100%}
+.kb th,.kb td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid #efc7d5}
+.kb strong{color:#8f1246}
+.kb .note{color:#6b4a5c}
